@@ -1,0 +1,12 @@
+4000   SUM      START      4000       
+4000   FTRST    LDX        ZERO       045015
+4003            LDA        ZERO       005015
+4006   LOOP     ADD        TABLE      18C012
+4009            TIX        COUNT      2C5012
+400C            JLT        LOOP       384006
+400F            RSUB                  4C0000
+4012   TABLE    RESB       4096       
+5012   COUNT    RESW       1          
+5015   ZERO     WORD       0          000000
+5018   TOTAL    RESW       1          
+501B            END        FIRST      
